@@ -5,7 +5,7 @@ price :number,
 category :string,
 rating :number,
 stock :number,
-brand :string,
+brand? :string,
 dimensions:{
     width : number,
     height : number,
