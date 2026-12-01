@@ -16,3 +16,11 @@ export type ProductsResponse = {
   products: Product[];
   total: number;
 };
+
+export type Student ={
+    id :number;
+    name :string;
+    grade : number;
+    city : string;
+    phone ?:string;
+};
