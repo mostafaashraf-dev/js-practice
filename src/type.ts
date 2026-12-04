@@ -24,3 +24,11 @@ export type Student ={
     city : string;
     phone ?:string;
 };
+
+export type ToDo={
+    userId:number;
+    id:number;
+    title: string;
+    completed:boolean;
+
+}
